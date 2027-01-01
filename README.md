@@ -1,1 +1,1 @@
-# ai-voice-genarator
+# ai-voice-genaratorcd /home/workdir/artifacts/elevenlabs-clone-starter
